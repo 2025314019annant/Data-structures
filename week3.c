@@ -6,7 +6,7 @@ void Intialsprint(char name[]) {
     char firstName[50], middleName[50], lastName[50];
     int i, j = 0, k = 0;
 
-    sscanf(name, "%s %s %s", firstName, middleName, lastName);
+    scanf(name, "%s %s %s", firstName, middleName, lastName);
 
     printf("%c", firstName[0]);
     if (strlen(middleName) > 0) {
